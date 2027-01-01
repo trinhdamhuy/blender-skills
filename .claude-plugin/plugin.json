@@ -1,10 +1,20 @@
 {
-  "name": "blender-agent-skills",
-  "version": "2.1.4",
-  "description": "28 Blender skills for modeling, materials, rigging, animation, shots and export verification in live or headless workflows.",
-  "author": { "name": "EL4CTEO" },
-  "homepage": "https://github.com/EL4CTEO/blender-skills",
-  "repository": "https://github.com/EL4CTEO/blender-skills",
+  "name": "living-3d-skills",
+  "version": "1.0.0",
+  "description": "31 Blender skills for people and animals, from reference photos to a checked export. Based on EL4CTEO/blender-skills.",
+  "author": {
+    "name": "EL4CTEO"
+  },
   "license": "MIT",
-  "keywords": ["blender", "bpy", "3d", "game-assets", "rigging", "pbr", "texturing", "hair", "terrain", "toon", "roblox", "unity", "unreal", "godot"]
+  "keywords": [
+    "blender",
+    "bpy",
+    "3d",
+    "characters",
+    "animals",
+    "marine",
+    "rigging",
+    "game-assets",
+    "unity"
+  ]
 }

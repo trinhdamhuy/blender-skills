@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Creature Pipeline"
+  short_description: "Take a person or animal from photos to export"
+  default_prompt: "Use $blender-creature-pipeline to plan this animal and run the checks for its current stage."
