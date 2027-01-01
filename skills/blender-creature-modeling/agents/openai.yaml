@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Creature Modeling"
+  short_description: "Shape and paint animals from real photos"
+  default_prompt: "Use $blender-creature-modeling to build the first LOD0 of this species from licensed reference photos."

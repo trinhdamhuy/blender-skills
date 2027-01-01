@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Creature Rigging"
+  short_description: "Rig animals and check fins, limbs and clips"
+  default_prompt: "Use $blender-creature-rigging to check that every fin stays attached and moves in every clip."

@@ -32,6 +32,9 @@ For multi-stage work, [workflow recipes](references/workflows.md) cover handoffs
 
 | Work | Skill | Entry points |
 |---|---|---|
+| A whole person or animal, all stages | `blender-creature-pipeline` | `creature_gate` |
+| Animal shape, skin and references | `blender-creature-modeling` | uses `creature_gate` |
+| Animal rigs, fins, limbs, gaits | `blender-creature-rigging` | `part_check` |
 | Scene units, paths, libraries | `blender-scene-setup` | `scene_audit` |
 | Mechanical forms, shading | `blender-hardsurface-modeling` | `apply_stack` |
 | Organic detail | `blender-sculpting` | `sculpt_ops` |
